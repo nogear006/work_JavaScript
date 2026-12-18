@@ -80,3 +80,17 @@ console.log(yellow);
 console.log(green);
 
 
+
+const student = {
+    name: "Nogear",
+    position: "Student",
+    age: 400,
+}
+console.log(student);
+const { name, position, age} = student
+console.log(name);
+console.log(position);
+console.log(age);
+
+
+
